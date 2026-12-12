@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <meta name="description" content="روایت امروز؛ خبرها می‌گذرند، روایت‌ها می‌مانند.">
+  <title>روایت امروز | خبرها می‌گذرند، روایت‌ها می‌مانند</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span id="todayDate">روایت امروز</span>
+      <span class="top-note">ویژه‌نامه اختصاصی روایت امروز</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container masthead">
+      <a class="brand-mark" href="#" aria-label="صفحه نخست">
+        <svg viewBox="0 0 100 100" role="img" aria-label="نشان ZN">
+          <circle cx="50" cy="50" r="44" fill="none" stroke="#14213d" stroke-width="3"/>
+          <path d="M13 40 Q50 8 87 40 M13 60 Q50 92 87 60" fill="none" stroke="#c9233a" stroke-width="2.5"/>
+          <path d="M29 27 L70 27 L37 70 L73 70" fill="none" stroke="#c9233a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M57 42 L57 78 M57 61 L75 78" fill="none" stroke="#14213d" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+      </a>
+      <div class="brand-copy">
+        <div class="brand-title">روایت امروز</div>
+        <div class="brand-tagline">خبرها می‌گذرند، روایت‌ها می‌مانند.</div>
+      </div>
+      <div class="editor">
+        <div class="signature">𝓩𝓪𝓱𝓻𝓪</div>
+        <span>سردبیر و خبرنگار</span>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">☰</button>
+    </div>
+    <nav class="nav-wrap">
+      <div class="container nav-inner" id="navInner">
+        <a class="active" href="#home">صفحه نخست</a>
+        <a href="#special">گزارش ویژه</a>
+        <a href="#interview">مصاحبه اختصاصی</a>
+        <a href="#dossier">پرونده محرمانه</a>
+        <a href="#about">درباره ما</a>
+        <a href="#contact">تماس با تحریریه</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="breaking">
+      <div class="container breaking-inner">
+        <span class="breaking-label">خبر فوری</span>
+        <span class="breaking-text">روایت امروز؛ نگاهی دقیق‌تر به خبرهایی که اهمیت دارند.</span>
+      </div>
+    </section>
+
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow">رسانه مستقل | روایت، تحلیل، آگاهی</span>
+        <h1>هر خبر، فقط یک اتفاق نیست؛ <em>آغاز یک روایت است.</em></h1>
+        <p>در «روایت امروز» تلاش می‌کنیم فراتر از تیترها برویم؛ دقیق بخوانیم، منصفانه بپرسیم و روشن روایت کنیم.</p>
+        <a class="primary-btn" href="#latest">مطالعه تازه‌ترین مطالب <span>←</span></a>
+      </div>
+      <div class="hero-art" aria-label="طرح گرافیکی کره زمین">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="globe">
+          <span class="globe-line line-a"></span><span class="globe-line line-b"></span>
+          <span class="iran-shape">ایران</span>
+          <b>ZN</b>
+        </div>
+        <div class="art-caption">روایت دقیق، نگاه مستقل</div>
+      </div>
+    </section>
+
+    <section class="container section" id="latest">
+      <div class="section-heading">
+        <div><span class="eyebrow">از تحریریه</span><h2>تازه‌ترین روایت‌ها</h2></div>
+        <div class="search-box"><input id="searchInput" type="search" placeholder="جست‌وجو در مطالب..." aria-label="جست‌وجو"><span>⌕</span></div>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="همه">همه مطالب</button>
+        <button class="filter" data-filter="جامعه">جامعه</button>
+        <button class="filter" data-filter="جهان">جهان</button>
+        <button class="filter" data-filter="فرهنگ">فرهنگ</button>
+        <button class="filter" data-filter="یادداشت">یادداشت</button>
+      </div>
+      <div class="news-grid" id="newsGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>مطلبی با این عبارت پیدا نشد.</p>
+    </section>
+
+    <section class="feature-band" id="special">
+      <div class="container feature-inner">
+        <div>
+          <span class="eyebrow light">پرونده این شماره</span>
+          <h2>پشت هر تیتر، داستانی برای شنیدن وجود دارد.</h2>
+          <p>گزارش‌های ویژه روایت امروز با تمرکز بر زمینه‌ها، آدم‌ها و جزئیاتی که معمولاً در تیترها جا می‌مانند.</p>
+        </div>
+        <a href="#latest" class="outline-btn">دیدن گزارش‌ها <span>←</span></a>
+      </div>
+    </section>
+
+    <section class="container split-sections">
+      <article class="editor-note" id="about">
+        <span class="eyebrow">یادداشت سردبیر</span>
+        <h2>روایت، مسئولیت ماست.</h2>
+        <p>ما باور داریم خبررسانی فقط انتقال اتفاق‌ها نیست؛ تلاشی است برای فهم بهتر جهان اطرافمان. در این مسیر، دقت، احترام به مخاطب و وفاداری به حقیقت را اصل کار قرار می‌دهیم.</p>
+        <div class="note-sign">𝓩𝓪𝓱𝓻𝓪 <small>سردبیر روایت امروز</small></div>
+      </article>
+      <article class="side-card" id="interview">
+        <div class="side-icon">گفت‌وگو</div>
+        <span class="eyebrow">مصاحبه اختصاصی</span>
+        <h2>پرسیدن، اولین قدم برای فهمیدن است.</h2>
+        <p>گفت‌وگوهایی صریح و محترمانه با کسانی که حرفی برای گفتن دارند.</p>
+        <a href="#contact">پیشنهاد سوژه <span>←</span></a>
+      </article>
+      <article class="side-card dark-card" id="dossier">
+        <div class="side-icon">پرونده</div>
+        <span class="eyebrow light">پرونده محرمانه</span>
+        <h2>جزئیات مهم را از قلم نمی‌اندازیم.</h2>
+        <p>این بخش برای گزارش‌های تحقیقی و پرونده‌های چندبخشی در نظر گرفته شده است.</p>
+        <a href="#contact">ارتباط با تحریریه <span>←</span></a>
+      </article>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><span class="eyebrow light">در ارتباط باشیم</span><h2>سوژه‌ای برای روایت دارید؟</h2><p>پیشنهادها و دیدگاه‌هایتان را برای تحریریه ارسال کنید.</p></div>
+        <a class="outline-btn" href="mailto:news@example.com?subject=پیام%20به%20تحریریه%20روایت%20امروز">ارسال ایمیل به تحریریه</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>روایت امروز</strong><p>خبرها می‌گذرند، روایت‌ها می‌مانند.</p></div>
+      <span>تمامی حقوق این وب‌سایت محفوظ است.</span>
+    </div>
+  </footer>
+
+  <dialog id="articleDialog" class="article-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="بستن">×</button>
+    <span class="eyebrow" id="dialogCategory"></span>
+    <h2 id="dialogTitle"></h2>
+    <p class="dialog-meta" id="dialogMeta"></p>
+    <div id="dialogBody"></div>
+    <p class="sample-warning">این مطلب نمونه نمایشی است و خبر واقعی محسوب نمی‌شود.</p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
